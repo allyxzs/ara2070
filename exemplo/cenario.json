@@ -1,0 +1,11 @@
+{
+  "scenario": "Transhumanism Futures Atlas — fictional demo (2026-12-18)",
+  "values": {
+    "benefit": 4,
+    "evidence": 2,
+    "access": 2,
+    "reversibility": 3,
+    "consent": 4,
+    "safety_risk": 3
+  }
+}
